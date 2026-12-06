@@ -277,27 +277,27 @@
    1. Add a new object to WEEKS (numbers from the weekly summary).
    2. Add new daily weigh-ins to DAILY_WEIGHTS: [date, lbs, "am"|"pm"].
    3. Update META (current status + focus items).
-   Then re-push index.html to GitHub (push script or upload).
+   Then commit to main in this repo. This repo is the only copy (local push retired Dec 6, 2026).
    ================================================================ */
 
 const META = {
-  updated: "2026-11-29",
+  updated: "2026-12-06",
   startWeight: 286.3,
   startDate: "2026-03-03",
   originalGoal: 236,
   goal: 215,
   dose: "7.5mg",
-  doseNote: "7.5mg weekly; Sunday cadence. Injected Sun Nov 29 @ 7.5mg; prior dose Sun Nov 22 @ 7.5mg. No side effects.",
+  doseNote: "7.5mg weekly; Sunday cadence. Injected Sun Dec 6 @ 7.5mg; prior dose Sun Nov 29 @ 7.5mg. No side effects.",
   injectionDay: "Sunday",
-  troughWindow: "Fri Dec 4 to Sun Dec 6",
-  statusLine: "<strong>Best sleep week in months.</strong> Sleep averaged <strong>7h27</strong>, with three nights over 8 hours and only <strong>23 min</strong> awake per night; the one early wake (<strong>3:52 AM</strong>) fell on the second night after the dose, the second straight week a bad night sat next to injection day. Protein averaged <strong>108.9g/day</strong> on 6 complete days, a third straight week over 100g, but only <strong>3 of 6</strong> days hit target, and both real misses opened without the breakfast shake. Thanksgiving held at <strong>2,300 cal / 91g</strong>. Steps averaged <strong>5,714/day</strong>, closing with back-to-back long walks. The scale is parked until the next weigh-in; the last valid read stands at <strong>218.20 lbs</strong> (Oct 29): <strong>68.1 down, 3.2 to go</strong>.",
-  focusDesc: "From the Week 39 summary (Nov 22 to Nov 28)",
+  troughWindow: "Fri Dec 11 to Sun Dec 13",
+  statusLine: "<strong>Intake slid the wrong way.</strong> Protein averaged <strong>94.8g/day</strong>, the first week under 100g since the restart, with only <strong>2 of 7</strong> days at target; four straight skipped breakfasts produced three misses. Calories fell about 500 a day to <strong>1,869</strong>, putting the week at a calibrated <strong>-625/day</strong> deficit, the first real deficit since recovery began. The injection-day dip came back on Nov 29 after two clean weeks. Walking front-loaded with three straight long walks, then three rest days (<strong>4,913 steps/day</strong>). Sleep was the least fragmented of the recovery (<strong>18 min</strong> awake) but shorter at <strong>6h48</strong>. The last valid read stands at <strong>218.20 lbs</strong> (Oct 29): <strong>68.1 down, 3.2 to go</strong>.",
+  focusDesc: "From the Week 40 summary (Nov 29 to Dec 5)",
   focus: [
-    "<strong>Shake at breakfast, every day.</strong> Both real protein misses this week were the two mornings that opened without it.",
-    "<strong>Confirm lifting clearance before the first session.</strong> The restriction ends about Nov 30; re-test at the last loads at RPE 6 and bank two clean sessions before progressing.",
-    "<strong>Watch the two nights after the dose.</strong> Two straight weeks of dose-adjacent sleep disruption; Nov 29 to Dec 1 is the next look.",
-    "<strong>Anchor protein through the trough, Fri Dec 4 to Sun Dec 6.</strong> Trough days ran the week's highest calories; make sure protein rides with them.",
-    "<strong>Keep the walk rhythm.</strong> Back-to-back long walks at full pace closed the week; build from there.",
+    "<strong>Shake at breakfast, every day.</strong> Four skipped breakfasts this week produced three protein misses. A deficit with protein under target and no lifting is the lean-mass-loss setup.",
+    "<strong>Get full lifting clearance on Dec 11, hinge and core included.</strong> Then get Day A in that weekend at the Aug 6 loads, RPE 6.",
+    "<strong>Protect injection-day protein.</strong> The dose-day dip came back on Nov 29; plan dinner on Sunday, not just breakfast.",
+    "<strong>Add a short walk on rest days.</strong> Four days under 5,000 steps pulled the average down more than another long walk would lift it.",
+    "<strong>Anchor protein through the trough, Fri Dec 11 to Sun Dec 13.</strong>",
   ],
 };
 
@@ -342,6 +342,7 @@ const WEEKS = [
   { n: 37, label: "Nov 8–14",      end: "2026-11-14", wt: null,  chg: null, prot: 114, hits: 5, logged: 7, cal: 2369, steps: 7783,  sleep: 390,  deficit: null, train: "missed",   note: "NO CLOSE. Recovery week 2. No weight records Oct 30 to Nov 15; the last valid read is Oct 29 @ 218.2 (68.1 lbs lost, 3.2 to goal). Weigh-ins resume next week as a new baseline, not a delta. All 7 days logged (Nov 10 to 14 entered retroactively). Protein 114.2g avg, 5 of 7 at target, the best protein week since early July; a breakfast shake on six of seven mornings carried it. Calories 2,369 avg, near maintenance by design, zero sub-floor days. Steps 7,783 avg, all 7 days; 325 walking min across 11 sessions, with walks of 68 and 71 min. Sleep 6h30 avg, 25 min awake/night, early termination 4 of 7. Zero lifts, 101-day layoff; lifting resumes at clearance, about Nov 30. Deficit not a target in recovery (about -125/day, effectively maintenance). Baseline TDEE holds at 2,494. Zepbound restarted Nov 15 @ 7.5mg." },
   { n: 38, label: "Nov 15\u201321",     end: "2026-11-21", wt: null,  chg: null, prot: 107.5, hits: 5, logged: 7, cal: 2330, steps: 5462,  sleep: 430,  deficit: null, train: "missed",   note: "NO CLOSE. Recovery week 3. No weight records Oct 30 to Nov 22; the last valid read is Oct 29 @ 218.2 (68.1 lbs lost, 3.2 to goal). The first fasted-AM weigh-in is set for Nov 23 as a new baseline, not a delta. All 7 days logged. Protein 107.5g avg, 5 of 7 at target, a second straight week over 100g. The Zepbound restart held up: injection day Nov 15 was the week's best protein day (2,480 cal / 124g), breaking the dose-day dip pattern, and trough days hit 110g and 120g. The one real miss, Nov 17 (80g), was a grazing day with no anchor meal after breakfast. Calories 2,330 avg, near maintenance by design, zero sub-floor days. Steps 5,462 avg, all 7 days, on a deliberate walk/rest rhythm: three walks of 65 to 67 min at full pace, planned rest days between. 222 walking min across 4 sessions. Sleep 7h10 avg, 33 min awake/night, early termination 0 of 7. Zero lifts, 108-day layoff; lifting resumes at clearance, about Nov 30. Deficit not a target in recovery (about -164/day). Baseline TDEE holds at 2,494. Injected Nov 22 @ 7.5mg, no side effects." },
   { n: 39, label: "Nov 22\u201328",     end: "2026-11-28", wt: null,  chg: null, prot: 108.9, hits: 3, logged: 6, cal: 2372, steps: 5714,  sleep: 447,  deficit: null, train: "missed",   note: "NO CLOSE. Recovery week 4. No weight records Oct 30 to Nov 29; the last valid read is Oct 29 @ 218.2 (68.1 lbs lost, 3.2 to goal). The scale is parked until the next weigh-in, which becomes a new baseline rather than a delta. Nutrition complete on 6 of 7 days (Nov 24 dinner unlogged, excluded from averages). Protein 108.9g avg on complete days, 3 of 6 at target, a third straight week over 100g; both real misses (Nov 23, Nov 27) opened without the breakfast shake. Injection day Nov 22 was the week's best protein day (2,525 cal / 143g), breaking the dose-day dip pattern for a second straight week. Thanksgiving held at 2,300 cal / 91g. Calories 2,372 avg, near maintenance by design, zero sub-floor days. Steps 5,714 avg, all 7 days; 236 walking min across 5 sessions, closing with back-to-back long walks Friday and Saturday. Sleep 7h27 avg, 23 min awake/night, early termination 1 of 7 (Nov 23 to 24, the second night after the dose); the best sleep week in months. Zero lifts, 115-day layoff; lifting resumes at clearance, about Nov 30. Deficit not a target in recovery (about -122/day on logged days). Baseline TDEE holds at 2,494. Injected Nov 29 @ 7.5mg, no side effects." },
+  { n: 40, label: "Nov 29\u2013Dec 5",  end: "2026-12-05", wt: null,  chg: null, prot: 94.8, hits: 2, logged: 7, cal: 1869, steps: 4913,  sleep: 408,  deficit: -625, train: "missed",   note: "NO CLOSE. Recovery week 5. No weight records Oct 30 to Dec 6; the last valid read is Oct 29 @ 218.2 (68.1 lbs lost, 3.2 to goal), 38 days stale. The scale stays parked; the next reading becomes the new baseline. Nutrition complete on all 7 days. Protein 94.8g avg, 2 of 7 at target, the first week under 100g since the restart; calories fell about 500/day to 1,869 with zero sub-floor days. Breakfast skipped Dec 2 to 5 (confirmed); those four days went 1 for 4 at target. Injection-day dip returned on Nov 29 (1,495 cal / 63g), the fifth confirmed home instance after two clean dose days. Calibrated deficit -625/day, the first real deficit week since recovery began. Steps 4,913 avg, all 7 days; 181 walking min across 4 sessions, three straight long walks Nov 30 to Dec 2, then three planned rest days. Sleep 6h48 avg, 18 min awake/night (least fragmented of the recovery), early termination 0 of 7; the loss was late bedtimes and early wake-ups. Zero lifts, 122-day layoff; restart waits for clearance at a Dec 11 follow-up visit. Baseline TDEE holds at 2,494. Injected Dec 6 @ 7.5mg, no side effects." },
 ];
 
 // [date, lbs, "am"|"pm"] — am = fasted/morning read unless noted
